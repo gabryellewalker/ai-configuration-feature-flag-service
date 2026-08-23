@@ -1,0 +1,20 @@
+[
+  {
+    "name": "prompt_regression_gate",
+    "enabled": true,
+    "rollout_percentage": 100,
+    "description": "Run prompt regression checks before rollout."
+  },
+  {
+    "name": "new_model_router",
+    "enabled": true,
+    "rollout_percentage": 25,
+    "description": "Gradual rollout for a new model-routing strategy."
+  },
+  {
+    "name": "experimental_rag_retriever",
+    "enabled": false,
+    "rollout_percentage": 0,
+    "description": "Experimental retrieval path."
+  }
+]
